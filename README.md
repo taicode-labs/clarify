@@ -4,7 +4,7 @@ Ship a modern docs site from your own repository.
 
 Clarify turns MDX, OpenAPI, and project content into a fast, multilingual, self-hostable documentation experience your team actually owns.
 
-[中文版本](./README.zh-CN.md)
+[中文版本](./README.zh-CN.md) · [العربية](./README.ar.md)
 
 ---
 
