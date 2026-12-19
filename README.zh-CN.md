@@ -4,7 +4,7 @@
 
 Clarify 把 MDX、OpenAPI 和项目内容组织成一个快速、多语言、可自托管，而且真正归你团队所有的文档体验。
 
-[English Version](./README.md)
+[English Version](./README.md) · [العربية](./README.ar.md)
 
 ---
 
